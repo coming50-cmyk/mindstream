@@ -1,0 +1,19 @@
+{
+  "root": {
+    "title": "Plan",
+    "children": [
+      {
+        "kind": "topic",
+        "tid": "t0001",
+        "title": "Release",
+        "children": [
+          {
+            "kind": "item",
+            "title": "Build",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
